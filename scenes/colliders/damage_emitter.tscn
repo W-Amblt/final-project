@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ej62hcng6y86"]
+
+[node name="DamageEmitter" type="Area3D" unique_id=1366732420]
+collision_layer = 0
+collision_mask = 0
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1192172418]
+debug_color = Color(0.89501786, 0.1407243, 0.3691763, 0.41960785)

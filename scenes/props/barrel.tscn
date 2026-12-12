@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://cpo67xq1wy6sq"]
+
+[ext_resource type="Texture2D" uid="uid://gka4djtq8ujb" path="res://scenes/props/tilt_minus_15_64.png" id="1_i1o76"]
+[ext_resource type="Script" uid="uid://d3sposwlh7xkr" path="res://scenes/props/barrel.gd" id="1_nhfpi"]
+[ext_resource type="PackedScene" uid="uid://ws8pun8cj2g6" path="res://scenes/colliders/damage_receiver.tscn" id="2_mvosc"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mvosc"]
+radius = 0.23925781
+height = 0.74424744
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nhfpi"]
+size = Vector3(0.567749, 0.6706543, 0.4099121)
+
+[node name="Barrel" type="StaticBody3D" unique_id=1754649583]
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("1_nhfpi")
+knockback_intensity = 5.0
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1075202907]
+centered = false
+offset = Vector2(-16, -32)
+texture = ExtResource("1_i1o76")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1111196543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16441232, -0.0049819946, -0.0046394467)
+shape = SubResource("CapsuleShape3D_mvosc")
+
+[node name="DamageReceiver" parent="." unique_id=287964543 instance=ExtResource("2_mvosc")]
+collision_layer = 64
+
+[node name="CollisionShape3D" parent="DamageReceiver" index="0" unique_id=1179059659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15252686, 0.0010986328, -0.045532227)
+shape = SubResource("BoxShape3D_nhfpi")
+
+[editable path="DamageReceiver"]

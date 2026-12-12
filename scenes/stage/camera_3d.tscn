@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cr64ai25y3ora"]
+
+[sub_resource type="GDScript" id="GDScript_iw5ad"]
+script/source = "extends Camera3D
+
+@export var player: CharacterBody3D
+
+func _process(delta: float) -> void:
+	if player.position.x > position.x:
+		position.x = player.position.x
+"
+
+[node name="Camera" type="Camera3D" unique_id=832294968]
+script = SubResource("GDScript_iw5ad")

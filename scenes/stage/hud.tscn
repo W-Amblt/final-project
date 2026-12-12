@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://bx08pdkn05m5i"]
+
+[ext_resource type="Script" uid="uid://b0aycbleomfwj" path="res://scenes/stage/hud.gd" id="1_quhs7"]
+
+[node name="HUD" type="CanvasLayer" unique_id=591812056]
+follow_viewport_enabled = true
+script = ExtResource("1_quhs7")
+
+[node name="Control" type="Control" parent="." unique_id=1553273601]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HUDArea" type="Area3D" parent="Control" unique_id=1599342169]
+
+[node name="HUDAreaSpr" type="Sprite3D" parent="Control/HUDArea" unique_id=1043714391]
+
+[node name="LivesLabel" type="Label" parent="Control/HUDArea" unique_id=167208908]
+theme_override_constants/outline_size = 16
+theme_override_font_sizes/font_size = 32
+text = "Remaining Lives: "
+
+[node name="ScoreLabel" type="Label" parent="Control/HUDArea" unique_id=1786630745]
+offset_left = 1024.0
+offset_top = 1.0
+offset_right = 1124.0
+offset_bottom = 46.0
+theme_override_constants/outline_size = 16
+theme_override_font_sizes/font_size = 32
+text = "Score:"
+
+[node name="ProgressBar" type="ProgressBar" parent="Control/HUDArea" unique_id=899409717]
+modulate = Color(1.7182678e-05, 0.88602436, 0.16339827, 1)
+z_index = 1
+offset_left = 462.0
+offset_top = 2.0
+offset_right = 781.0
+offset_bottom = 46.0
+theme_override_constants/outline_size = 8
+max_value = 30.0
+value = 30.0
+
+[node name="Score" type="Label" parent="Control/HUDArea" unique_id=1278284514]
+offset_left = 1182.0
+offset_top = 2.0
+offset_right = 1278.0
+offset_bottom = 47.0
+theme_override_constants/outline_size = 16
+theme_override_font_sizes/font_size = 32
+text = "0"
+
+[node name="Lives" type="Label" parent="Control/HUDArea" unique_id=1348850835]
+offset_left = 313.0
+offset_top = 1.0
+offset_right = 436.0
+offset_bottom = 46.0
+theme_override_constants/outline_size = 16
+theme_override_font_sizes/font_size = 32
+text = "0"

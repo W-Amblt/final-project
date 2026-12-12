@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://cpp7ldhkvuy68"]
+
+[ext_resource type="Texture2D" uid="uid://csjqjdg5uek7c" path="res://landscape.png" id="1_ecxui"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ecxui"]
+size = Vector3(56.92624, 37.74109, 2.081192)
+
+[node name="stage" type="Node3D" unique_id=2097889274]
+
+[node name="Backgrounds" type="Node3D" parent="." unique_id=15491775]
+
+[node name="Sprite3D" type="Sprite3D" parent="Backgrounds" unique_id=2111634435]
+transform = Transform3D(0.95, 0, 0, 0, 0.95, 0, 0, 0, 0.95, 0, 0, 0)
+texture = ExtResource("1_ecxui")
+
+[node name="WorldColliders" type="Node3D" parent="." unique_id=128386434]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="WorldColliders" unique_id=1618187485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.015265, -0.3778452, 0)
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WorldColliders/StaticBody3D" unique_id=1215149356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0748754, 4.465224, 3.762749)
+shape = SubResource("BoxShape3D_ecxui")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="WorldColliders" unique_id=20927977]
+transform = Transform3D(0.99999875, -0.00036471145, -0.001544753, 0.00037931977, 0.9999551, 0.009466748, 0.001541231, -0.009467321, 0.999954, -1.015265, -0.3778452, 25.254545)
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WorldColliders/StaticBody3D2" unique_id=1077793548]
+transform = Transform3D(1, -7.275958e-12, 0, 2.2555469e-10, 1, 7.450581e-09, 0, 0, 1, -0.033801377, 4.7826247, -6.3099613)
+shape = SubResource("BoxShape3D_ecxui")

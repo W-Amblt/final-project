@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d1blua6k35nqb"
+path="res://.godot/imported/Cliff_Base_Waterfall.obj-98fc9d63c479fbb0fde9ac899af1b642.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Cliff_Base_Waterfall.obj-98fc9d63c479fbb0fde9ac899af1b642.mesh"]
+
+source_file="res://scenes/landscapes/modular_terrain_collections/Modular Terrain Cliff/Cliff_Base_Waterfall.obj"
+dest_files=["res://.godot/imported/Cliff_Base_Waterfall.obj-98fc9d63c479fbb0fde9ac899af1b642.mesh", "res://.godot/imported/Cliff_Base_Waterfall.obj-98fc9d63c479fbb0fde9ac899af1b642.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

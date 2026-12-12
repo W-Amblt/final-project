@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cg3vhq10trek5"
+path="res://.godot/imported/Prop_Docks_Corner_Supports.obj-7e5f45a4bc37147ebba2d4642bf1c181.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Prop_Docks_Corner_Supports.obj-7e5f45a4bc37147ebba2d4642bf1c181.mesh"]
+
+source_file="res://scenes/landscapes/modular_terrain_collections/Modular Terrain Beach/Prop_Docks_Corner_Supports.obj"
+dest_files=["res://.godot/imported/Prop_Docks_Corner_Supports.obj-7e5f45a4bc37147ebba2d4642bf1c181.mesh", "res://.godot/imported/Prop_Docks_Corner_Supports.obj-7e5f45a4bc37147ebba2d4642bf1c181.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

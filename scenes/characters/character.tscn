@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://btb87ujv3go0i"]
+
+[ext_resource type="Script" uid="uid://bosud7jwr3aq3" path="res://scenes/characters/character.gd" id="1_x31xa"]
+[ext_resource type="PackedScene" uid="uid://ej62hcng6y86" path="res://scenes/colliders/damage_emitter.tscn" id="2_1bdar"]
+[ext_resource type="Texture2D" uid="uid://ckuykeuokbcv6" path="res://assets/player/shadow.png" id="2_2qjml"]
+[ext_resource type="PackedScene" uid="uid://ws8pun8cj2g6" path="res://scenes/colliders/damage_receiver.tscn" id="3_e22cc"]
+
+[node name="Character" type="CharacterBody3D" unique_id=1644559617]
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("1_x31xa")
+speed = 5.0
+
+[node name="ShadowSprite" type="Sprite3D" parent="." unique_id=726151980]
+transform = Transform3D(1, 0, 0, 0, -4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0)
+texture = ExtResource("2_2qjml")
+
+[node name="CharacterSprite" type="Sprite3D" parent="." unique_id=702848856]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=418840538]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=128599204]
+
+[node name="DamageEmitter" parent="." unique_id=1366732420 instance=ExtResource("2_1bdar")]
+
+[node name="DamageReceiver" parent="." unique_id=287964543 instance=ExtResource("3_e22cc")]
+
+[editable path="DamageEmitter"]
+[editable path="DamageReceiver"]
