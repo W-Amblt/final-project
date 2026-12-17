@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://b13a4h88t85pp"]
+
+[ext_resource type="ArrayMesh" uid="uid://c57i7bwytf06e" path="res://scenes/landscapes/modular_terrain_collections/Modular Terrain Hilly/Grass_Flat.obj" id="1_juolw"]
+[ext_resource type="PackedScene" uid="uid://cr64ai25y3ora" path="res://scenes/stage/camera_3d.tscn" id="2_3vlbf"]
+[ext_resource type="ArrayMesh" uid="uid://dlsqa0cuqh0k4" path="res://scenes/landscapes/modular_terrain_collections/Modular Terrain Hilly/Prop_Fence_Post_1.obj" id="2_vq7r3"]
+[ext_resource type="ArrayMesh" uid="uid://d2oswqullfhg0" path="res://scenes/landscapes/modular_terrain_collections/Modular Terrain Hilly/Prop_Fence_Gate_1.obj" id="3_ldnsq"]
+[ext_resource type="PackedScene" uid="uid://cwqtimsxj0vlr" path="res://scenes/characters/player.tscn" id="3_q2le0"]
+[ext_resource type="ArrayMesh" uid="uid://cp1idymve1llo" path="res://scenes/landscapes/modular_terrain_collections/Modular Terrain Hilly/Prop_Tree_Cedar_1.obj" id="4_g15iv"]
+[ext_resource type="ArrayMesh" uid="uid://2doj4wjtdhis" path="res://scenes/landscapes/modular_terrain_collections/Modular Terrain Hilly/Prop_Flower_Daisy.obj" id="5_ldnsq"]
+[ext_resource type="PackedScene" uid="uid://bkkr4tp0x8bnn" path="res://scenes/characters/basic_enemy.tscn" id="9_cwy52"]
+[ext_resource type="PackedScene" uid="uid://bx08pdkn05m5i" path="res://scenes/stage/hud.tscn" id="9_hrmnr"]
+[ext_resource type="PackedScene" uid="uid://b020swd2g8ooe" path="res://scenes/stage/checkpoint.tscn" id="10_hrmnr"]
+[ext_resource type="PackedScene" uid="uid://cpo67xq1wy6sq" path="res://scenes/props/barrel.tscn" id="11_qjaev"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qjaev"]
+size = Vector3(15.775391, 13.318359, 19.329956)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o23st"]
+size = Vector3(16.558746, 9.413696, 14.061035)
+
+[node name="Stage1" type="Node3D" unique_id=1513204264]
+
+[node name="Landscape" type="Area3D" parent="." unique_id=1774302611]
+
+[node name="GrassFlat" type="MeshInstance3D" parent="Landscape" unique_id=1691813168]
+transform = Transform3D(12, 0, 0, 0, 1, 0, 0, 0, 10, 4.6955976, -0.1534903, -2.2819524)
+mesh = ExtResource("1_juolw")
+
+[node name="Light" type="DirectionalLight3D" parent="Landscape" unique_id=274055637]
+transform = Transform3D(1, 0, 0, 0, 0.08419959, 0.99644893, 0, -0.99644893, 0.08419959, 2.1873217, 30.034723, 0)
+light_energy = 3.851
+light_angular_distance = 15.15
+shadow_enabled = true
+shadow_bias = 1.189
+shadow_normal_bias = 2.693
+shadow_blur = 4.861
+
+[node name="GrassFlat2" type="MeshInstance3D" parent="Landscape" unique_id=1833870625]
+transform = Transform3D(12, 0, 0, 0, 1, 0, 0, 0, 10, 16.647846, -0.1534903, -2.2819524)
+mesh = ExtResource("1_juolw")
+
+[node name="PropFencePost1" type="MeshInstance3D" parent="Landscape" unique_id=979596351]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.65531504, 0.050858557, 1.8797388)
+mesh = ExtResource("2_vq7r3")
+
+[node name="PropFenceGate1" type="MeshInstance3D" parent="Landscape" unique_id=1930418510]
+transform = Transform3D(8, 0, 0, 0, 1, 0, 0, 0, 1, 2.9254422, 0.047481626, 1.8890624)
+mesh = ExtResource("3_ldnsq")
+
+[node name="PropFenceGate1" type="MeshInstance3D" parent="Landscape/PropFenceGate1" unique_id=333012157]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0963805, -0.04774031, -0.018971443)
+mesh = ExtResource("3_ldnsq")
+
+[node name="PropTreeCedar1" type="MeshInstance3D" parent="Landscape" unique_id=1227415211]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.53626233, 0, -5.109007)
+mesh = ExtResource("4_g15iv")
+
+[node name="PropTreeCedar2" type="MeshInstance3D" parent="Landscape" unique_id=1024263765]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 6.357324, 0, -5.109007)
+mesh = ExtResource("4_g15iv")
+
+[node name="PropTreeCedar3" type="MeshInstance3D" parent="Landscape" unique_id=117880228]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 4.3396716, 0, -5.109007)
+mesh = ExtResource("4_g15iv")
+
+[node name="PropTreeCedar4" type="MeshInstance3D" parent="Landscape" unique_id=1818784221]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 2.3801334, 0, -5.109007)
+mesh = ExtResource("4_g15iv")
+
+[node name="PropFlowerDaisy" type="MeshInstance3D" parent="Landscape" unique_id=1362074601]
+transform = Transform3D(0.22692333, 0, -0.9739126, 0, 1, 0, 0.9739126, 0, 0.22692333, 2.3361454, 0.026746988, -2.9505353)
+mesh = ExtResource("5_ldnsq")
+
+[node name="GrassFlat3" type="MeshInstance3D" parent="Landscape" unique_id=1617806393]
+transform = Transform3D(32, 0, 0, 0, 1, 0, 0, 0, 10, 36.27192, -0.1534903, -2.2819524)
+mesh = ExtResource("1_juolw")
+
+[node name="GrassFlat4" type="MeshInstance3D" parent="Landscape" unique_id=192680054]
+transform = Transform3D(32, 0, 0, 0, 1, 0, 0, 0, 10, 67.93661, -0.1534903, -2.2819524)
+mesh = ExtResource("1_juolw")
+
+[node name="GrassFlat5" type="MeshInstance3D" parent="Landscape" unique_id=1897354700]
+transform = Transform3D(32, 0, 0, 0, 1, 0, 0, 0, 10, 99.61204, -0.1534903, -2.2819524)
+mesh = ExtResource("1_juolw")
+
+[node name="GrassFlat6" type="MeshInstance3D" parent="Landscape" unique_id=1997965484]
+transform = Transform3D(32, 0, 0, 0, 1, 0, 0, 0, 10, 131.16911, -0.1534903, -2.2819524)
+mesh = ExtResource("1_juolw")
+
+[node name="Camera" parent="." unique_id=832294968 node_paths=PackedStringArray("player") instance=ExtResource("2_3vlbf")]
+transform = Transform3D(1, 0, 0, 0, 0.9350239, 0.35458472, 0, -0.35458472, 0.9350239, 2.684583, 3.109528, 4.5955706)
+player = NodePath("../Player")
+
+[node name="CollisionShape3D" parent="Camera/Area3D" parent_id_path=PackedInt32Array(832294968, 1100769000) index="0" unique_id=406485409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6442869, 0, -0.03582716)
+
+[node name="Player" parent="." unique_id=1644559617 instance=ExtResource("3_q2le0")]
+transform = Transform3D(5, 0, 0, 0, 4.9996686, -0.057595015, 0, 0.057595015, 4.9996686, 0.54701704, 1.5006466, -0.6125858)
+
+[node name="PropFenceGate1" type="MeshInstance3D" parent="." unique_id=860519855]
+transform = Transform3D(8, 0, 0, 0, 1, 0, 0, 0, 1, 20.599327, 0.047481626, 1.8890624)
+mesh = ExtResource("3_ldnsq")
+
+[node name="BasicEnemy" parent="." unique_id=1780345210 node_paths=PackedStringArray("player") instance=ExtResource("9_cwy52")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 8.975857, 1.9390726, -2.2136002)
+player = NodePath("../Player")
+
+[node name="HUD" parent="." unique_id=591812056 node_paths=PackedStringArray("player") instance=ExtResource("9_hrmnr")]
+player = NodePath("../Player")
+
+[node name="BasicEnemy2" parent="." unique_id=570969088 node_paths=PackedStringArray("player") instance=ExtResource("9_cwy52")]
+transform = Transform3D(3, 0, 0, 0, 2.999801, -0.034557007, 0, 0.034557007, 2.999801, 12.846081, 1.939, 0.3611459)
+player = NodePath("../Player")
+
+[node name="Checkpoint" parent="." unique_id=1724942066 node_paths=PackedStringArray("camera") instance=ExtResource("10_hrmnr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.274227, 0, 0)
+collision_mask = 134
+EnemyPoints = 2
+camera = NodePath("../Camera")
+
+[node name="CollisionShape3D" parent="Checkpoint/Area3D" parent_id_path=PackedInt32Array(1724942066, 864540927) index="0" unique_id=1289444349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8432865, 2.8408203, 1.164978)
+shape = SubResource("BoxShape3D_qjaev")
+
+[node name="CollisionShape3D" parent="Checkpoint" index="1" unique_id=932016205]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4285469, 4.705075, -2.6638575)
+shape = SubResource("BoxShape3D_o23st")
+debug_color = Color(1, 0.36078432, 0.3529412, 0.94509804)
+
+[node name="Barrel" parent="." unique_id=1754649583 instance=ExtResource("11_qjaev")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 7.4050837, 0.9685725, -2.1053908)
+
+[connection signal="emit_element_color" from="Player" to="HUD" method="_on_element_change"]
+[connection signal="update_health" from="Player" to="HUD" method="_on_player_update_health"]
+[connection signal="update_lives" from="Player" to="HUD" method="_on_player_update_lives"]
+[connection signal="on_enemy_dead" from="BasicEnemy" to="Checkpoint" method="on_enemy_is_dead"]
+[connection signal="on_enemy_dead" from="BasicEnemy2" to="Checkpoint" method="on_enemy_is_dead"]
+[connection signal="checkpoint_cleared" from="Checkpoint" to="Camera" method="_on_checkpoint_cleared"]
+
+[editable path="Camera"]
+[editable path="Checkpoint"]

@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="final_project"
-run/main_scene="uid://c2lwtug2pc8bi"
+run/main_scene="uid://dvw7vpeewsb8t"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+SceneLoader="*uid://doidpbydhwlpe"
 
 [display]
 

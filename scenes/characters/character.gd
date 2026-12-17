@@ -13,6 +13,7 @@ const GRAVITY := 600.0
 @onready var character_sprite := $CharacterSprite
 @onready var damage_emitter := $DamageEmitter
 @onready var damage_receiver : DamageReceiver = $DamageReceiver
+@onready var knockback_timer: Timer = $KnockbackTimer
 enum State {IDLE, WALK, ATTACK, TAKEOFF, JUMP, LAND, HURT}
 enum Direction {LEFT, RIGHT, UP, DOWN}
 
@@ -118,6 +119,7 @@ func can_jump() -> bool:
 func on_action_complete():
 	state = State.IDLE
 	
+
 func on_takeoff_complete():
 	state = State.JUMP
 	height_speed = jump_intensity
@@ -135,7 +137,9 @@ func on_received_damage(damage: int, direction: Vector3) -> void:
 		queue_free()
 	else:
 		state = State.HURT
+		character_sprite.modulate = Color(1, 0.62, 0, 1)
 		velocity = direction * knockback_intensity
+		knockback_timer.start(0.10 * knockback_intensity)
 
 func change_element():
 	pass
@@ -154,3 +158,8 @@ func on_emit_damage(damage_receiver: DamageReceiver) -> void:
 	if damage_receiver.global_position.z > global_position.z:
 		direction = Vector3.BACK
 	damage_receiver.damage_received.emit(damage, direction)
+
+
+func _on_knockback_timer_timeout() -> void:
+	character_sprite.modulate = Color(1,1,1,1)
+	state = State.IDLE

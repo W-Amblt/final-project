@@ -4,11 +4,30 @@
 script/source = "extends Camera3D
 
 @export var player: CharacterBody3D
+var checkpoint_can_move: bool = true
 
 func _process(delta: float) -> void:
-	if player.position.x > position.x:
+	if player.position.x > position.x and checkpoint_can_move == true:
 		position.x = player.position.x
+
+func _on_checkpoint_cleared():
+	checkpoint_can_move = true
+
+func _on_area_3d_area_entered(area: Area3D) -> void:
+	checkpoint_can_move = false
 "
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iw5ad"]
+size = Vector3(6.845703, 1, 1.4732666)
 
 [node name="Camera" type="Camera3D" unique_id=832294968]
 script = SubResource("GDScript_iw5ad")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1100769000]
+collision_layer = 129
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=406485409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.040893555, 0, -0.035827637)
+shape = SubResource("BoxShape3D_iw5ad")
+
+[connection signal="area_entered" from="Area3D" to="." method="_on_area_3d_area_entered"]

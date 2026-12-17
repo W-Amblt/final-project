@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://dvw7vpeewsb8t"]
+
+[ext_resource type="Script" uid="uid://cmotnlwbntqp" path="res://scenes/stage/title_screen.gd" id="1_u6dw2"]
+
+[node name="TitleScreen" type="Node3D" unique_id=1605360795 node_paths=PackedStringArray("start_button")]
+script = ExtResource("1_u6dw2")
+start_button = NodePath("Elements/Button")
+initial_scene = &"uid://b13a4h88t85pp"
+
+[node name="Elements" type="Area3D" parent="." unique_id=751785937]
+
+[node name="GameTitle" type="Label" parent="Elements" unique_id=381161613]
+offset_left = 428.0
+offset_top = 256.0
+offset_right = 829.0
+offset_bottom = 435.0
+theme_override_font_sizes/font_size = 64
+text = "Sum of the Elements"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="CreatedBy" type="Label" parent="Elements" unique_id=1506994173]
+offset_left = 971.0
+offset_top = 688.0
+offset_right = 1270.0
+offset_bottom = 711.0
+text = "A Final Project by Lilian Ambeault 2026"
+
+[node name="Button" type="Button" parent="Elements" unique_id=1363141239]
+offset_left = 497.0
+offset_top = 503.0
+offset_right = 761.0
+offset_bottom = 633.0
+theme_override_font_sizes/font_size = 64
+text = "Start"

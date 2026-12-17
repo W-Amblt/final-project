@@ -25,5 +25,9 @@ texture = ExtResource("2_2qjml")
 
 [node name="DamageReceiver" parent="." unique_id=287964543 instance=ExtResource("3_e22cc")]
 
+[node name="KnockbackTimer" type="Timer" parent="." unique_id=1018304040]
+
+[connection signal="timeout" from="KnockbackTimer" to="." method="_on_knockback_timer_timeout"]
+
 [editable path="DamageEmitter"]
 [editable path="DamageReceiver"]
